@@ -8,11 +8,18 @@
 // let text = `Sizi bir daha gormeyimize sadiq ${firstName} ${lastName}`;
 // console.log(text);
 
-let firstName = "Selina";
- let lastName = "Kim";
- let text = `Sizin adiniz ${firstName} ${lastName}.Tanisdiqimiza cox sadam!`;
-console.log(text);
+// 
 
-let fullName = "Selina Kim"
-console.log(fullName. length -1)
- 
+
+
+let name = prompt("Selin");
+console.log("Salam, " + name + "!");
+
+
+let a = Number(prompt("5"));
+let b = Number(prompt("6"));
+
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
