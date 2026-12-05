@@ -11,15 +11,39 @@
 // 
 
 
+//  let name = prompt("Selin");
+// console.log("Salam, " + name + "!");
 
-let name = prompt("Selin");
-console.log("Salam, " + name + "!");
+
+//  let a = Number(prompt("5"));
+//  let b = Number(prompt("6"));
+
+//  console.log(a + b);
+//  console.log(a - b);
+//  console.log(a * b);
+//  console.log(a / b);
 
 
-let a = Number(prompt("5"));
-let b = Number(prompt("6"));
+// let num = 10;
+// console.log{num >};
+// console.log{num <};
+// console.log{num >=};
+// console.log{num <=};
+// console.log{num !=};
 
-console.log(a + b);
-console.log(a - b);
-console.log(a * b);
-console.log(a / b);
+
+
+// let num = 20;
+// console.log{num >};
+// console.log{num <};
+// console.log{num >=};
+// console.log{num <=};
+// console.log{num !=};
+
+let age = Number(prompt("Enter your age:"));
+
+if (age < 18) {
+    console.log("İcazə verilmədi");
+} else {
+    console.log("İcazə verildi");
+}
