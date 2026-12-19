@@ -69,13 +69,36 @@
 
 // }
   
-let num = Number(prompt("Dörd rəqəmli ədəd daxil edin:"));
 
-let a = Math.round(num / 1000);
-let b = Math.round(num / 100) % 10;
-let c = Math.round(num / 10) % 10;
-let d = num % 10;
 
-let sum = a + b + c + d;
 
-console.log(sum);
+
+// let text = "soz daxil et";
+
+// for(let i=0; i < text.length; i++){
+//     console.log(i);
+//     console.log(text(i)+"-" + i);
+//     console.log(text{i});
+
+// }
+
+
+
+// let text = "h,ello, ,worl,d";
+// for(let i=0; i < text.length; i++){
+//    console.log(i);
+//     console.log(text(i)+"-" + i);
+//    console.log(text{i});
+
+
+text = input("Mətni daxil edin: ");
+
+for i in text:
+    if i >= '0' and i <= '9':
+        print("Mətndə rəqəm var.");
+        break;
+else:
+    print("Mətndə rəqəm yoxdur.");
+
+
+
